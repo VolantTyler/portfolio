@@ -44,9 +44,9 @@ npm run build
 ```
 
 Only the regions between `<!-- generated:NAME start -->` and `<!-- generated:NAME end -->` markers
-in `index.html` are rewritten. Hero copy, layout, the evidence matrix, and the hand-written
+in `index.html` are rewritten. Hero copy, layout, the Volant AI Solutions section, the evidence matrix, and the hand-written
 Agent-Ready Portfolio card are authored by hand and left alone. `agents.json` is *merged*, so its
-`privacy`, `documents`, `publicContact`, and `evidenceMatrix` blocks survive regeneration.
+`privacy`, `documents`, `publicContact`, `currentVenture`, and `evidenceMatrix` blocks survive regeneration.
 
 ```bash
 npm run check

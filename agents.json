@@ -11,6 +11,14 @@
     "summary": "Full-stack software engineer with experience shipping React/TypeScript and Laravel applications at nonprofit scale, plus hands-on applied AI systems work.",
     "privacy": "Public-safe profile. Phone and address are not duplicated in this machine-readable file; consult the downloadable resume only when a human reviewer needs full resume contact details."
   },
+  "currentVenture": {
+    "name": "Volant AI Solutions",
+    "role": "Founder",
+    "url": "https://volantaisolutions.com/",
+    "service": "Volant AI for Families",
+    "summary": "An in-person AI advisory service for busy families and individuals in Glen Rock, New Jersey, and nearby towns. Tyler listens to how a family's week works and sets up AI helpers with them for scheduling, sorting, and reminders.",
+    "servicesUrl": "https://volantaisolutions.com/services.json"
+  },
   "documents": {
     "resumePdf": "docs/Tyler-Resume.pdf",
     "technicalBriefsPdf": "docs/Tyler-Technical-Briefs.pdf",

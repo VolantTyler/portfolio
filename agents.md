@@ -15,6 +15,15 @@ Last updated: 2026-10-07
 - Email: tylerstahl@gmail.com
 - LinkedIn: https://linkedin.com/in/tyler-j-stahl
 
+## Current venture
+
+### Founder — Volant AI Solutions
+
+Volant AI for Families: An in-person AI advisory service for busy families and individuals in Glen Rock, New Jersey, and nearby towns. Tyler listens to how a family's week works and sets up AI helpers with them for scheduling, sorting, and reminders.
+
+- Website: https://volantaisolutions.com/
+- Services and prices: https://volantaisolutions.com/services.json
+
 ## Core competencies
 
 Multi-agent orchestration, CrewAI, Hybrid LLM inference, Antigravity, Gemma4, Google AI Studio, Codex / GPT, Anthropic API, Human-in-the-loop controls, PII masking, Agent evaluation, Embeddings / RAG, Vertex AI, Ollama, Cursor Agent SDK, Model Context Protocol, Weights & Biases Weave, JavaScript, React, TypeScript, Next.js, Alpine, Tailwind CSS, Livewire, Figma, Adobe XD, Storybook, UX Design / Prototyping, Performance optimization, Firebase, Firestore, Sequelize, Postgres / Drizzle ORM, Python, FastAPI, Slack Bolt, Google Docs / Drive APIs, Laravel, GraphQL, SQLite, Clerk OAuth, PHP, Cypress, Playwright, Docker, CI/CD, GitHub Actions, Release support, Stakeholder collaboration, Deep listening, Agile / Scrum, Consensus-building, Cross-department collaboration.
