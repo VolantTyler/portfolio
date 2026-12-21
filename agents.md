@@ -31,7 +31,7 @@ Built a Vercel-hosted MCP server that exposes markdown engineering patterns as t
 - Dual-acceptance auth documented and shipped so the same URL works for OAuth clients and Bearer-configured IDE/curl without smart surface detection.
 - Personal Cursor skill (`knowledge-vault`) that steers agents to query the vault before inventing process.
 
-### LLM Reasoning with Human Decisions & PII Masking
+### Family Scheduling Agent with Human Review & PII Masking
 
 Live: https://www.kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/in-summery-ai
 
