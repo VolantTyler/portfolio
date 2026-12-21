@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "LLM Reasoning with Human Decisions & PII Masking",
+      "name": "Family Scheduling Agent with Human Review & PII Masking",
       "status": "documented",
       "liveUrl": "https://www.kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/in-summery-ai",
       "screenshots": [

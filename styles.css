@@ -1014,7 +1014,7 @@ body.preview-embed {
 }
 
 .project-subtitle {
-  margin: -0.35rem 0 0.6rem;
+  margin: 0.4rem 0 0.6rem;
   color: var(--muted);
   font-size: 0.85rem;
   font-weight: 600;

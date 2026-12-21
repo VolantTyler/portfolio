@@ -65,7 +65,7 @@
         "Deterministic eval harness with absolute quality gates (e.g., 90% triager accuracy, 80% workflow pass rate) and baseline regression tracking."
       ],
       "portfolioVisible": true,
-      "portfolioHeadline": "LLM Reasoning with Human Decisions & PII Masking",
+      "portfolioHeadline": "Family Scheduling Agent with Human Review & PII Masking",
       "portfolioBlurb": "A multi-agent scheduling concierge that masks PII before inference and pauses for a human when its confidence drops below 80%, turning messy family email into a reconciled calendar.",
       "portfolioImage": "insummery-dashboard.png",
       "portfolioLinks": [
