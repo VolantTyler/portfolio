@@ -8,7 +8,7 @@ Full-stack software engineer with experience shipping React/TypeScript and Larav
 
 _Public-safe profile. Phone and address are not duplicated in this machine-readable file; consult the downloadable resume only when a human reviewer needs full resume contact details._
 
-Last updated: 2026-10-07
+Last updated: 2026-12-21
 
 ## Contact
 
@@ -110,6 +110,13 @@ Built a periodically refreshed industry briefing as a Vite/React static site on 
 - Multi-panel dashboard covering valuations, public markets, model capability, usage, app store rankings, capital, energy/data centers, and related analyst notes (per deployed site).
 
 ## Experience
+
+### Founder — Volant AI Solutions
+
+_Nov 2026 - Present_
+
+- Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.
+- Published the business site for both people and AI assistants, with services and booking rules available as structured data.
 
 ### Applied AI Developer — Independent R&D
 
