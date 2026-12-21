@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-10-07",
+  "lastUpdated": "2026-12-21",
   "candidate": {
     "name": "Tyler Stahl",
     "headline": "Full-Stack Software Engineer and Applied AI Developer",
@@ -245,6 +245,15 @@
     }
   ],
   "experience": [
+    {
+      "organization": "Volant AI Solutions",
+      "role": "Founder",
+      "dates": "Nov 2026 - Present",
+      "evidence": [
+        "Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.",
+        "Published the business site for both people and AI assistants, with services and booking rules available as structured data."
+      ]
+    },
     {
       "organization": "Independent R&D",
       "role": "Applied AI Developer",
