@@ -171,7 +171,7 @@ ${items}
 
 /**
  * agents.json is merged, not overwritten. Site-owned blocks (privacy, documents,
- * publicContact, evidenceMatrix) and per-project fields the résumé schema has no
+ * publicContact, currentVenture, evidenceMatrix) and per-project fields the résumé schema has no
  * source for (status, keyFocus, buildNarrative) are carried across untouched.
  */
 function buildAgentsJson(previous, data) {
@@ -212,6 +212,22 @@ function buildAgentsJson(previous, data) {
   };
 }
 
+/** Hand-maintained in agents.json; omitted when the block is absent. */
+function ventureMd(v) {
+  if (!v) return [];
+  return [
+    "## Current venture",
+    "",
+    `### ${v.role} — ${v.name}`,
+    "",
+    `${v.service}: ${v.summary}`,
+    "",
+    `- Website: ${v.url}`,
+    `- Services and prices: ${v.servicesUrl}`,
+    "",
+  ];
+}
+
 function buildAgentsMd(a) {
   const lines = [
     `# ${a.candidate.name} — Agent Profile`,
@@ -231,6 +247,7 @@ function buildAgentsMd(a) {
     `- Email: ${a.candidate.publicContact.email}`,
     `- LinkedIn: ${a.candidate.publicContact.linkedin}`,
     "",
+    ...ventureMd(a.currentVenture),
     "## Core competencies",
     "",
     a.coreCompetencies.join(", ") + ".",

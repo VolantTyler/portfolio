@@ -541,6 +541,32 @@ h3 {
   color: var(--muted);
 }
 
+/* Keeps the heading clear of the sticky header when reached from the nav. */
+.venture {
+  scroll-margin-top: 2.5rem;
+}
+
+/* The logo art has its own cream background, so show it whole on a matching field. */
+.venture-media {
+  background: #faf6ec;
+}
+
+.venture-media img {
+  object-fit: contain;
+}
+
+.venture-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0.25rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.venture-list strong {
+  color: var(--ink);
+}
+
 .tech-list {
   display: flex;
   flex-wrap: wrap;
@@ -819,6 +845,17 @@ body.preview-embed {
   .agent-table .evidence-row,
   .evidence-row {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 880px) {
+  .site-nav {
+    gap: 0;
+  }
+
+  .site-nav a {
+    padding-inline: 0.55rem;
+    white-space: nowrap;
   }
 }
 
