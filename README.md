@@ -28,6 +28,7 @@ The remaining project cards use `assets/project-previews.png` as temporary artwo
 ## Pages
 
 - `index.html` - public portfolio resume
+- `ai-is-a-big-deal.html` - standalone essay on AI in 2026 (hand-written; unlinked and `noindex` until launch)
 - `agents.html` - human-readable agent profile
 - `agents.json` - structured agent-readable profile
 - `agents.md` - plain-text agent-readable profile

@@ -1,0 +1,53 @@
+/* Styles for ai-is-a-big-deal.html only. Shares tokens with styles.css. */
+.bd-hero { padding-bottom: 2.5rem; }
+.bd-hero h1 { max-width: 16ch; font-size: clamp(2.5rem, 6.5vw, 5rem); }
+.bd-hero .hero-lede { margin-top: 1.4rem; }
+.bd-block { display: block; width: 100%; height: auto; margin-top: 2rem; border-radius: var(--radius); }
+.bd-section { padding-top: 3rem; padding-bottom: 3rem; scroll-margin-top: 4.5rem; }
+.bd-section h2 { max-width: 20ch; font-size: clamp(1.8rem, 3.6vw, 3rem); }
+.bd-prose { max-width: 700px; font-size: 1.08rem; line-height: 1.68; }
+.bd-prose p { margin: 1.1rem 0; }
+.bd-prose a, .bd-story a, .bd-chart a, .bd-note a { color: var(--green); text-underline-offset: 0.2em; }
+.bd-prose li { margin: 0.6rem 0; }
+
+.bd-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+
+.bd-chart { margin: 1.5rem 0 0; padding: 1.4rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.bd-chart h3, .bd-story .bd-chart h3 { max-width: none; font-size: 1.15rem; line-height: 1.3; }
+.bd-chart .bd-sub, .bd-story .bd-chart .bd-sub { margin: 0.35rem 0 1.1rem; color: var(--muted); font-size: 0.9rem; }
+.bd-chart figcaption { margin-top: 1.1rem; color: var(--muted); font-size: 0.84rem; }
+.bd-bars { display: grid; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.bd-bars li { display: grid; grid-template-columns: 8.2rem minmax(0, 1fr); gap: 0.75rem; align-items: center; font-size: 0.9rem; }
+.bd-track { display: flex; align-items: center; gap: 0.5rem; border-left: 1px solid var(--line); }
+.bd-bar { flex: 0 0 auto; width: calc((100% - 5rem) * var(--v)); min-width: 2px; height: 1.25rem; background: var(--green); border-radius: 0 4px 4px 0; }
+.bd-value { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bd-label small { display: block; color: var(--muted); font-size: 0.78rem; }
+
+.bd-stories { display: grid; gap: 1rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.bd-story { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.25rem; padding: 1.75rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.bd-rank { color: var(--green); font-size: 2.6rem; font-weight: 900; line-height: 1; }
+.bd-story h3 { max-width: 30ch; font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.2; }
+.bd-story p { max-width: 700px; margin: 0.85rem 0 0; line-height: 1.65; }
+.bd-story .bd-why { padding: 0.9rem 1rem; background: var(--green-2); border-radius: var(--radius); }
+.bd-story .bd-src { color: var(--muted); font-size: 0.86rem; }
+
+.bd-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 700px; margin: 1.2rem 0 0; padding: 0; list-style: none; }
+.bd-steps li { padding-top: 0.7rem; border-top: 4px solid var(--green); font-size: 0.9rem; line-height: 1.45; }
+.bd-steps strong { display: block; }
+
+.bd-decisions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.bd-decisions li { padding: 1.25rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.bd-decisions p { margin: 0.5rem 0 0; color: var(--muted); }
+.bd-tint { width: 100%; max-width: none; background: var(--soft); }
+.bd-tint > * { width: min(100%, calc(var(--max) - 2.5rem)); margin-left: auto; margin-right: auto; }
+.bd-tint .bd-prose { max-width: none; }
+.bd-tint .bd-prose > * { max-width: 700px; }
+.bd-note { max-width: 700px; color: var(--muted); font-size: 0.92rem; }
+
+@media (max-width: 760px) {
+  .bd-split, .bd-decisions { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .bd-story { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; padding: 1.25rem; }
+  .bd-bars li { grid-template-columns: 6.4rem minmax(0, 1fr); }
+  .bd-steps { grid-template-columns: minmax(0, 1fr); }
+  .bd-block { min-height: 190px; object-fit: cover; }
+}
