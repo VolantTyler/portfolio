@@ -63,3 +63,4 @@
   .bd-cols { gap: 0.3rem; }
   .bd-collabel { font-size: 0.66rem; }
 }
+.bd-tagline span { display: inline-block; }
