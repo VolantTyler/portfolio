@@ -107,11 +107,11 @@
         <figure class="bd-chart">
 <h3>Who has ever used an AI chatbot</h3>
 <p class="bd-sub">Percent of U.S. adults, February 2026</p>
-<ul class="bd-pies">
-  <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:66"/></svg><b>66%</b><span>Ages 18 to 29</span></li>
-  <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:61"/></svg><b>61%</b><span>Ages 30 to 49</span></li>
-  <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:42"/></svg><b>42%</b><span>Ages 50 to 64</span></li>
-  <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:23"/></svg><b>23%</b><span>Ages 65 and up</span></li>
+<ul class="bd-bars">
+  <li><span class="bd-label">Ages 18 to 29</span><span class="bd-track"><span class="bd-bar" style="--v:1.000"></span><span class="bd-value">66%</span></span></li>
+  <li><span class="bd-label">Ages 30 to 49</span><span class="bd-track"><span class="bd-bar" style="--v:0.924"></span><span class="bd-value">61%</span></span></li>
+  <li><span class="bd-label">Ages 50 to 64</span><span class="bd-track"><span class="bd-bar" style="--v:0.636"></span><span class="bd-value">42%</span></span></li>
+  <li><span class="bd-label">Ages 65 and up</span><span class="bd-track"><span class="bd-bar" style="--v:0.348"></span><span class="bd-value">23%</span></span></li>
 </ul>
 <figcaption>Source: <a href="https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/">Pew Research Center</a>, survey of 5,119 adults.</figcaption>
 </figure>
@@ -123,23 +123,23 @@
         <ul class="bd-poll-list">
             <li>
               <label class="bd-poll-label"><input type="checkbox" name="info"> <span>Asked an AI chatbot to look something up</span></label>
-              <span class="bd-share" data-poll-result><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:42"/></svg><b>42%</b></span>
+              <span class="bd-track" data-poll-result><span class="bd-bar" style="--v:0.42"></span><span class="bd-value">42%</span></span>
             </li>
             <li>
               <label class="bd-poll-label"><input type="checkbox" name="image"> <span>Made or edited a picture or video with an AI chatbot</span></label>
-              <span class="bd-share" data-poll-result><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:24"/></svg><b>24%</b></span>
+              <span class="bd-track" data-poll-result><span class="bd-bar" style="--v:0.24"></span><span class="bd-value">24%</span></span>
             </li>
             <li>
               <label class="bd-poll-label"><input type="checkbox" name="medical"> <span>Asked an AI chatbot for medical advice</span></label>
-              <span class="bd-share" data-poll-result><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:20"/></svg><b>20%</b></span>
+              <span class="bd-track" data-poll-result><span class="bd-bar" style="--v:0.20"></span><span class="bd-value">20%</span></span>
             </li>
             <li>
               <label class="bd-poll-label"><input type="checkbox" name="agent"> <span>Used an AI agent, which does a task for you, like booking travel or sending a message</span></label>
-              <span class="bd-share" data-poll-result><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:29"/></svg><b>29%</b></span>
+              <span class="bd-track" data-poll-result><span class="bd-bar" style="--v:0.29"></span><span class="bd-value">29%</span></span>
             </li>
             <li>
               <label class="bd-poll-label"><input type="checkbox" name="pay"> <span>Pay for an AI plan out of your own pocket</span></label>
-              <span class="bd-share" data-poll-result><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:15"/></svg><b>15%</b></span>
+              <span class="bd-track" data-poll-result><span class="bd-bar" style="--v:0.15"></span><span class="bd-value">15%</span></span>
             </li>
         </ul>
         <div class="bd-poll-actions" data-poll-actions hidden>
@@ -371,7 +371,7 @@
         </fieldset>
         <div data-vote-results>
           <p class="bd-sub" data-vote-summary tabindex="-1">Percent of U.S. adults in favor, September 2026</p>
-          <ul class="bd-pies bd-pair">
+          <ul class="bd-pies">
             <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:22"/></svg><b>22% for</b><span>A large data center near home</span></li>
             <li><svg class="bd-pie" viewBox="0 0 32 32" aria-hidden="true"><circle class="bd-rest" cx="16" cy="16" r="15.5"/><circle class="bd-slice" cx="16" cy="16" r="7.75" pathLength="100" style="--v:70"/></svg><b>70% for</b><span>If it helps lower local electric bills</span></li>
           </ul>

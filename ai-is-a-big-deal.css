@@ -88,8 +88,8 @@
 .bd-poll + .bd-split { margin-top: 2.5rem; }
 .bd-poll [hidden] { display: none; }
 .bd-poll [data-poll-summary]:focus { outline: none; }
-.bd-poll-list { display: grid; gap: 0.35rem; max-width: 700px; margin: 0; padding: 0; list-style: none; }
-.bd-poll-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.25rem 1.5rem; align-items: center; }
+.bd-poll-list { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; }
+.bd-poll-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.25rem 1.5rem; align-items: center; }
 .bd-poll-label { display: flex; gap: 0.7rem; align-items: center; min-height: 2.75rem; line-height: 1.4; }
 .bd-poll-label input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--green); }
 .bd-poll[data-view="ask"] li { grid-template-columns: minmax(0, 1fr); }
@@ -99,12 +99,15 @@
 .bd-poll-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
 .bd-poll-source { max-width: 700px; margin: 1.25rem 0 0; color: var(--muted); font-size: 0.84rem; line-height: 1.55; }
 @media (prefers-reduced-motion: no-preference) {
+  .bd-poll[data-view] .bd-bar { animation: bd-grow 0.6s ease-out; }
+  @keyframes bd-grow { from { width: 0; } }
   .bd-poll[data-view] .bd-slice { animation: bd-fill 0.6s ease-out; }
   @keyframes bd-fill { from { stroke-dasharray: 0 100; } }
 }
 @media (max-width: 760px) {
   .bd-poll-list { gap: 0.9rem; }
   .bd-poll[data-view="ask"] .bd-poll-list { gap: 0.35rem; }
+  .bd-poll-list li { grid-template-columns: minmax(0, 1fr); }
 }
 .bd-poll .button { font-family: inherit; font-size: 0.95rem; cursor: pointer; }
 .bd-poll[data-view="voted"] input { appearance: none; border: 1px solid var(--line); border-radius: 4px; }
@@ -121,14 +124,10 @@
 .bd-rest { fill: #e9dcbd; stroke: #a8946a; stroke-width: 0.4; }
 .bd-slice { fill: none; stroke: var(--c, var(--green)); stroke-width: 15.5; stroke-dasharray: var(--v) 100; stroke-dashoffset: var(--at, 0); transform: rotate(-90deg); transform-origin: 50% 50%; }
 .bd-cuts { fill: none; stroke: var(--white); stroke-width: 0.45; }
-.bd-pies { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem 1rem; margin: 0; padding: 0; list-style: none; text-align: center; }
+.bd-pies { display: grid; grid-template-columns: repeat(2, minmax(0, 13rem)); gap: 1.25rem 1rem; margin: 0; padding: 0; list-style: none; text-align: center; }
 .bd-pies li { display: grid; justify-items: center; align-content: start; gap: 0.15rem; font-size: 0.88rem; line-height: 1.35; }
 .bd-pies .bd-pie { max-width: 7rem; margin-bottom: 0.4rem; }
 .bd-pies b { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
-.bd-pair { grid-template-columns: repeat(2, minmax(0, 13rem)); }
-.bd-share { display: flex; align-items: center; gap: 0.6rem; }
-.bd-share .bd-pie { width: 2.9rem; }
-.bd-share b { min-width: 2.6rem; font-variant-numeric: tabular-nums; }
 .bd-whole { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; }
 .bd-whole .bd-pie { flex: 0 1 12.5rem; width: 12.5rem; }
 .bd-legend { flex: 1 1 13rem; display: grid; gap: 0.45rem; max-width: 20rem; margin: 0; padding: 0; list-style: none; font-size: 0.92rem; }
@@ -147,4 +146,3 @@
 .bd-time span { position: absolute; top: calc(100% + 0.45rem); left: -0.85rem; width: 1.7rem; color: var(--muted); font-size: 0.75rem; line-height: 1.25; text-align: center; }
 .bd-key { margin: 0; font-size: 0.9rem; line-height: 1.5; }
 .bd-pie, .bd-legend i, .bd-time i, .bd-bar { forced-color-adjust: none; print-color-adjust: exact; }
-@media (max-width: 760px) { .bd-pies:not(.bd-pair) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

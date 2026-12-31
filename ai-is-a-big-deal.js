@@ -26,7 +26,7 @@
     const count = boxes.filter((box) => box.checked).length;
     show(voted ? "voted" : "skipped");
     summary.textContent = voted
-      ? `You checked ${count} of ${boxes.length}. The pies show the percent of U.S. adults who say the same.`
+      ? `You checked ${count} of ${boxes.length}. The bars show the percent of U.S. adults who say the same.`
       : "Percent of U.S. adults who say each one is true for them.";
     summary.focus({ preventScroll: true });
   }
