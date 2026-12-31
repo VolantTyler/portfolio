@@ -32,11 +32,11 @@
   <script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-header>
     <a class="brand" href="#top" aria-label="Portfolio home">
-      <span class="brand-mark">TS</span>
+      <img class="brand-mark" src="assets/headshot-nav.jpg" alt="" width="40" height="40">
       <span>
         <strong>Tyler Stahl</strong>
         <small>Applied AI portfolio</small>
@@ -62,7 +62,22 @@
   </header>
 
   <main id="main">
-    <section id="top" class="hero section-pad">
+    <!-- Temporary top placement. To move it down the page, cut this whole section and paste it between two others;
+         drop the "year-banner" class to return it to a standard section. -->
+    <section id="ai-in-2026" class="section-pad year-banner" aria-labelledby="ai-in-2026-title">
+      <div class="section-intro">
+        <p class="eyebrow">2026 in review, for people who don’t follow AI</p>
+        <h2 id="ai-in-2026-title">AI is a big deal. You get a say in what happens next.</h2>
+        <p>
+          Eight AI stories from 2026, explained in plain English, with charts, quick polls, and my take on each one.
+        </p>
+        <div class="inline-actions">
+          <a class="button primary" href="ai-is-a-big-deal.html">Read it</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero section-pad">
       <div class="hero-copy">
         <p class="eyebrow">Full-stack software engineer / applied AI developer</p>
         <div class="hero-mobile-identity" aria-label="Mobile profile summary">
@@ -147,7 +162,8 @@
       </div>
       <article class="feature-layout">
         <div class="project-media venture-media">
-          <img src="assets/volant-ai-for-families.png" alt="Volant AI for Families logo" width="1200" height="630">
+          <img src="assets/volant-school-todos.jpg" width="1080" height="1350" loading="lazy"
+            alt="Two-panel comic, “School to-dos, brought together.” First, hands sort through a desk covered in papers, notes, a laptop and a phone. Then the same information is one short list on a tablet: coming up, turned in, and possibly missing.">
         </div>
         <div class="feature-copy">
           <p class="project-kicker">Glen Rock, New Jersey, and nearby towns</p>
@@ -167,19 +183,6 @@
           </div>
         </div>
       </article>
-    </section>
-
-    <section id="ai-in-2026" class="section-pad" aria-labelledby="ai-in-2026-title">
-      <div class="section-intro">
-        <p class="eyebrow">2026 in review, for people who don’t follow AI</p>
-        <h2 id="ai-in-2026-title">AI is a big deal. You get a say in what happens next.</h2>
-        <p>
-          Eight AI stories from 2026, explained in plain English, with charts, quick polls, and my take on each one.
-        </p>
-        <div class="inline-actions">
-          <a class="button primary" href="ai-is-a-big-deal.html">Read it</a>
-        </div>
-      </div>
     </section>
 
     <section class="featured section-pad" aria-labelledby="featured-title">
