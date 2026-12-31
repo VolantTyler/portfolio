@@ -13,8 +13,7 @@
 .bd-chart, .bd-why {
   color-scheme: only light;
   --cream: #f8f1e1;
-  --tan: #e3d0a9;
-  --lamp: #ffd047;
+  --lamp: #ffe48c;
   --ink: #18201d;
   --muted: #5a655f;
   --line: #d9cfba;
@@ -57,8 +56,7 @@
 .bd-story p { max-width: 700px; margin: 0.85rem 0 0; line-height: 1.65; }
 .bd-story .bd-why { max-width: 732px; margin-top: 1.75rem; overflow: hidden; background: var(--cream); border-radius: var(--radius); }
 .bd-story .bd-why p { margin: 0.95rem 1.1rem; }
-.bd-take { margin: 0; padding: 0.6rem 1.1rem; background: var(--tan); font-size: 1.35rem; line-height: 1.3; }
-.bd-take span { padding: 0.05rem 0.45rem; margin-left: -0.45rem; background: var(--lamp); border-radius: 4px; }
+.bd-take { margin: 0; padding: 0.6rem 1.1rem; background: var(--lamp); font-size: 1.35rem; line-height: 1.3; }
 .bd-story .bd-src { color: var(--muted); font-size: 0.86rem; }
 
 .bd-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 700px; margin: 1.2rem 0 0; padding: 0; list-style: none; }
