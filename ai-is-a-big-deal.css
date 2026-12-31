@@ -28,7 +28,8 @@
 .bd-story { padding: 1.75rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
 .bd-story h4 { margin: 0; max-width: 30ch; font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.2; }
 .bd-story p { max-width: 700px; margin: 0.85rem 0 0; line-height: 1.65; }
-.bd-story .bd-why { padding: 0.9rem 1rem; background: var(--green-2); border-radius: var(--radius); }
+.bd-story .bd-why { max-width: 732px; margin-top: 1.25rem; padding: 0.9rem 1rem; background: var(--green-2); border-radius: var(--radius); }
+.bd-story .bd-why p:first-child { margin-top: 0; }
 .bd-story .bd-src { color: var(--muted); font-size: 0.86rem; }
 
 .bd-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 700px; margin: 1.2rem 0 0; padding: 0; list-style: none; }
