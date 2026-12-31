@@ -125,6 +125,11 @@ a {
   font-weight: 800;
 }
 
+img.brand-mark {
+  flex: none;
+  object-fit: cover;
+}
+
 .brand strong,
 .brand small {
   display: block;
@@ -546,13 +551,78 @@ h3 {
   scroll-margin-top: 2.5rem;
 }
 
-/* The logo art has its own cream background, so show it whole on a matching field. */
+/* The comic is 4:5 with its own cream background, so show it whole on a matching field. */
+.venture .feature-layout {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+}
+
 .venture-media {
+  display: grid;
+  align-items: center;
   background: #faf6ec;
 }
 
 .venture-media img {
-  object-fit: contain;
+  height: auto;
+  min-height: 0;
+}
+
+/* Full-width band for the temporary "2026 in review" slot under the nav. */
+.year-banner {
+  width: 100%;
+  padding-block: clamp(1.75rem, 4vw, 2.75rem);
+  background: #24584a;
+  color: #ffffff;
+}
+
+.year-banner .section-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 2.5rem;
+  max-width: calc(var(--max) - 2.5rem);
+  margin: 0 auto;
+}
+
+.year-banner .section-intro > * {
+  grid-column: 1;
+}
+
+.year-banner h2 {
+  max-width: 24ch;
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+}
+
+.year-banner .section-intro p {
+  margin-bottom: 0;
+  color: #e3eee9;
+}
+
+.year-banner .section-intro .eyebrow {
+  margin-bottom: 0.7rem;
+  color: #ffd47e;
+  font-size: 0.85rem;
+  text-wrap: balance;
+}
+
+.year-banner .section-intro .inline-actions {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  margin: 0;
+}
+
+.year-banner .button.primary {
+  min-width: 9rem;
+  background: #ffd47e;
+  border-color: #ffd47e;
+  color: #18201d;
+  font-size: 1.05rem;
+}
+
+.year-banner .button.primary:hover,
+.year-banner .button.primary:focus-visible {
+  background: #ffffff;
+  border-color: #ffffff;
 }
 
 .venture-list {
@@ -819,6 +889,14 @@ body.preview-embed {
     grid-template-columns: 1fr;
   }
 
+  .venture-media {
+    justify-items: center;
+  }
+
+  .venture-media img {
+    max-width: 560px;
+  }
+
   .hero {
     min-height: auto;
   }
@@ -963,6 +1041,22 @@ body.preview-embed {
 
   .project-media img {
     min-height: 240px;
+  }
+
+  .venture .feature-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .year-banner {
+    padding-block: 1.75rem;
+  }
+
+  .year-banner .section-intro {
+    display: block;
+  }
+
+  .year-banner .section-intro .inline-actions {
+    margin-top: 1.25rem;
   }
 
   .evidence-row,
