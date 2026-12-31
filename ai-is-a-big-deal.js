@@ -44,9 +44,10 @@
   show("ask");
 })();
 
-// Two-step vote on data centers, shown next to a national survey.
-(() => {
-  const vote = document.querySelector("#data-center-poll");
+// Votes with one or more questions, shown next to a national survey.
+// describe(answers) returns the sentence a voter sees above the results.
+function setUpVote(selector, describe) {
+  const vote = document.querySelector(selector);
   if (!vote) return;
 
   const steps = [...vote.querySelectorAll("[data-vote-step]")];
@@ -56,9 +57,10 @@
   const actions = vote.querySelector("[data-vote-actions]");
   const next = actions.querySelector('[type="submit"]');
   const again = vote.querySelector("[data-vote-again]");
+  const surveyLabel = summary.textContent;
   let step = 0;
 
-  // step 0 or 1 asks a question; step 2 shows the results.
+  // Each step asks a question; the one after the last shows the results.
   function show(target) {
     step = target;
     const asking = step < steps.length;
@@ -72,7 +74,7 @@
     actions.hidden = !asking;
     results.hidden = asking;
     again.hidden = asking;
-    next.textContent = step === 0 ? "Next question" : "Show the results";
+    next.textContent = step < steps.length - 1 ? "Next question" : "Show the results";
   }
 
   function reveal(text) {
@@ -83,21 +85,15 @@
 
   vote.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (step === 0) {
-      show(1);
-      steps[1].querySelector("input").focus({ preventScroll: true });
+    if (step < steps.length - 1) {
+      show(step + 1);
+      steps[step].querySelector("input").focus({ preventScroll: true });
       return;
     }
-    const answers = new FormData(vote);
-    const before = answers.get("before");
-    const after = answers.get("after");
-    const yours = before === after
-      ? `You voted ${before} both times.`
-      : `You went from ${before} to ${after}.`;
-    reveal(`${yours} Among U.S. adults, the share in favor went from 22% to 70%.`);
+    reveal(describe(new FormData(vote)));
   });
   vote.querySelector("[data-vote-skip]").addEventListener("click", () => {
-    reveal("Percent of U.S. adults in favor, September 2026");
+    reveal(surveyLabel);
   });
   again.querySelector("button").addEventListener("click", () => {
     vote.reset();
@@ -106,4 +102,16 @@
   });
 
   show(0);
-})();
+}
+
+setUpVote("#data-center-poll", (answers) => {
+  const before = answers.get("before");
+  const after = answers.get("after");
+  const yours = before === after
+    ? `You voted ${before} both times.`
+    : `You went from ${before} to ${after}.`;
+  return `${yours} Among U.S. adults, the share in favor went from 22% to 70%.`;
+});
+
+setUpVote("#govern-poll", (answers) =>
+  `You picked ${answers.get("govern")}. Here’s who U.S. adults say should have the final say on AI safety, June 2026.`);
