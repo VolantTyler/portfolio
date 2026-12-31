@@ -64,3 +64,31 @@
   .bd-collabel { font-size: 0.66rem; }
 }
 .bd-tagline span { display: inline-block; }
+
+.bd-poll { margin-top: 2.5rem; }
+.bd-poll + .bd-split { margin-top: 2.5rem; }
+.bd-poll [hidden] { display: none; }
+.bd-poll [data-poll-summary]:focus { outline: none; }
+.bd-poll-list { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; }
+.bd-poll-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.25rem 1.5rem; align-items: center; }
+.bd-poll-label { display: flex; gap: 0.7rem; align-items: center; min-height: 2.75rem; line-height: 1.4; }
+.bd-poll-label input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--green); }
+.bd-poll[data-view="ask"] li { grid-template-columns: minmax(0, 1fr); }
+.bd-poll[data-view="ask"] .bd-poll-label { cursor: pointer; }
+.bd-poll:not([data-view="ask"]):not([data-view="voted"]) input { display: none; }
+.bd-poll[data-view="voted"] :checked + span { font-weight: 750; }
+.bd-poll-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.bd-poll-source { max-width: 700px; margin: 1.25rem 0 0; color: var(--muted); font-size: 0.84rem; line-height: 1.55; }
+@media (prefers-reduced-motion: no-preference) {
+  .bd-poll[data-view] .bd-bar { animation: bd-grow 0.6s ease-out; }
+  @keyframes bd-grow { from { width: 0; } }
+}
+@media (max-width: 760px) {
+  .bd-poll-list { gap: 0.9rem; }
+  .bd-poll[data-view="ask"] .bd-poll-list { gap: 0.35rem; }
+  .bd-poll-list li { grid-template-columns: minmax(0, 1fr); }
+}
+.bd-poll .button { font-family: inherit; font-size: 0.95rem; cursor: pointer; }
+.bd-poll[data-view="voted"] input { appearance: none; border: 1px solid var(--line); border-radius: 4px; }
+.bd-poll[data-view="voted"] input:checked { display: grid; place-items: center; background: var(--green); border-color: var(--green); }
+.bd-poll[data-view="voted"] input:checked::before { content: ""; width: 0.35rem; height: 0.65rem; margin-top: -0.15rem; border: solid var(--white); border-width: 0 2px 2px 0; transform: rotate(45deg); }
