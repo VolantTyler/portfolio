@@ -27,7 +27,7 @@
 .bd-hero h1 { max-width: 16ch; font-size: clamp(2.5rem, 6.5vw, 5rem); }
 .bd-hero .hero-lede { margin-top: 1.4rem; }
 .bd-block { display: block; width: 100%; height: auto; margin-top: 2rem; border-radius: var(--radius); }
-.bd-street { display: block; width: 100%; height: auto; min-height: 130px; margin-top: 3.5rem; border-radius: var(--radius); }
+.bd-street { display: block; width: 100%; height: auto; margin-top: 3.5rem; border-radius: var(--radius); }
 .bd-street + .bd-group { margin-top: 1.4rem; }
 .bd-section { padding-top: 3rem; padding-bottom: 3rem; scroll-margin-top: 4.5rem; }
 .bd-section h2 { max-width: 20ch; font-size: clamp(1.8rem, 3.6vw, 3rem); }
