@@ -278,6 +278,35 @@
   <div>
     <h4>Voters turned down data centers almost everywhere they were asked</h4>
     <p>AI runs in data centers, which are warehouses full of computers that use a lot of electricity and often a lot of water. On Election Day, 41 local measures across 10 states dealt with them. By one careful count, the side that wanted limits won 40.</p>
+    <form class="bd-chart bd-poll bd-vote" id="data-center-poll" aria-labelledby="data-center-poll-title">
+        <h4 id="data-center-poll-title">How would you vote?</h4>
+        <p class="bd-sub" data-vote-intro hidden>Two quick questions. Your answers stay on this page. Nothing is sent or saved.</p>
+        <fieldset data-vote-step hidden>
+          <legend>1. Are you for or against a data center in your community?</legend>
+          <label class="bd-poll-label"><input type="radio" name="before" value="for"> <span>For</span></label>
+          <label class="bd-poll-label"><input type="radio" name="before" value="against"> <span>Against</span></label>
+        </fieldset>
+        <fieldset data-vote-step hidden>
+          <legend>2. Now suppose it lowers your electricity rates instead of raising them, the water use and noise are fixed, and everyone gets free WiFi. How would you vote?</legend>
+          <label class="bd-poll-label"><input type="radio" name="after" value="for"> <span>For</span></label>
+          <label class="bd-poll-label"><input type="radio" name="after" value="against"> <span>Against</span></label>
+        </fieldset>
+        <div data-vote-results>
+          <p class="bd-sub" data-vote-summary tabindex="-1">Percent of U.S. adults in favor, September 2026</p>
+          <ul class="bd-bars">
+            <li><span class="bd-label">A large data center near home</span><span class="bd-track"><span class="bd-bar" style="--v:0.22"></span><span class="bd-value">22% for</span></span></li>
+            <li><span class="bd-label">If it helps lower local electric bills</span><span class="bd-track"><span class="bd-bar" style="--v:0.70"></span><span class="bd-value">70% for</span></span></li>
+          </ul>
+          <p class="bd-poll-source">Source: <a href="https://data.verasight.io/ai/data-centers-and-household-benefits/">Verasight</a>, survey of 1,500 adults. It asked about a large data center within 10 miles of home. Its second question was narrower than this one: the company would invest about $100 million over ten years to lower residents’ electricity bills. It didn’t mention water, noise or WiFi.</p>
+        </div>
+        <div class="bd-poll-actions" data-vote-actions hidden>
+          <button class="button primary" type="submit">Next question</button>
+          <button class="button secondary" type="button" data-vote-skip>See results without voting</button>
+        </div>
+        <div class="bd-poll-actions" data-vote-again hidden>
+          <button class="button secondary" type="button">Start over</button>
+        </div>
+      </form>
     <figure class="bd-chart">
 <h4>What four companies spent in nine months</h4>
 <p class="bd-sub">Capital spending, January to September 2026, in billions of dollars</p>

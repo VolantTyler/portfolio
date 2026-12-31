@@ -92,3 +92,10 @@
 .bd-poll[data-view="voted"] input { appearance: none; border: 1px solid var(--line); border-radius: 4px; }
 .bd-poll[data-view="voted"] input:checked { display: grid; place-items: center; background: var(--green); border-color: var(--green); }
 .bd-poll[data-view="voted"] input:checked::before { content: ""; width: 0.35rem; height: 0.65rem; margin-top: -0.15rem; border: solid var(--white); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+.bd-vote { margin-top: 1.5rem; }
+.bd-vote fieldset { margin: 0; padding: 0; border: 0; }
+.bd-vote legend { max-width: 700px; padding: 0; margin-bottom: 0.5rem; font-weight: 750; line-height: 1.45; }
+.bd-vote [data-vote-summary]:focus { outline: none; }
+.bd-vote .bd-bars li { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); }
+@media (max-width: 760px) { .bd-vote .bd-bars li { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; } }
