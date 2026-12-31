@@ -38,7 +38,7 @@
 
 .bd-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 
-.bd-chart { margin: 1.5rem 0 0; padding: 1.4rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.bd-chart { container-type: inline-size; margin: 1.5rem 0 0; padding: 1.4rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
 .bd-chart h3, .bd-story .bd-chart h4 { margin: 0; max-width: none; font-size: 1.15rem; line-height: 1.3; }
 .bd-chart .bd-sub, .bd-story .bd-chart .bd-sub { margin: 0.35rem 0 1.1rem; color: var(--muted); font-size: 0.9rem; }
 .bd-chart figcaption { margin-top: 1.1rem; color: var(--muted); font-size: 0.84rem; }
@@ -75,7 +75,6 @@
 @media (max-width: 760px) {
   .bd-split, .bd-decisions { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .bd-story { padding: 1.25rem; }
-  .bd-bars li { grid-template-columns: 6.4rem minmax(0, 1fr); }
   .bd-steps { grid-template-columns: minmax(0, 1fr); }
   .bd-block { min-height: 190px; object-fit: cover; }
 }
@@ -107,7 +106,10 @@
   .bd-poll[data-view] .bd-slice { animation: bd-fill 0.6s ease-out; }
   @keyframes bd-fill { from { stroke-dasharray: 0 100; } }
 }
-@media (max-width: 760px) {
+@container (max-width: 26rem) {
+  .bd-bars li { grid-template-columns: 6.4rem minmax(0, 1fr); }
+}
+@container (max-width: 34rem) {
   .bd-poll-list { gap: 0.9rem; }
   .bd-poll[data-view="ask"] .bd-poll-list { gap: 0.35rem; }
   .bd-poll-list li { grid-template-columns: minmax(0, 1fr); }
@@ -149,3 +151,38 @@
 .bd-time span { position: absolute; top: calc(100% + 0.45rem); left: -0.85rem; width: 1.7rem; color: var(--muted); font-size: 0.75rem; line-height: 1.25; text-align: center; }
 .bd-key { margin: 0; font-size: 0.9rem; line-height: 1.5; }
 .bd-pie, .bd-legend i, .bd-time i, .bd-bar { forced-color-adjust: none; print-color-adjust: exact; }
+
+/* Links to the four questions. They land with the lit-up street still in view. */
+.bd-jump { margin-top: 2.25rem; }
+.bd-jump p { margin: 0 0 0.75rem; font-weight: 750; }
+.bd-jump ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.bd-jump a { display: flex; align-items: center; gap: 0.9rem; height: 100%; min-height: 3.5rem; padding: 0.8rem 1rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); font-weight: 750; line-height: 1.3; text-decoration: none; }
+.bd-jump a:hover { border-color: var(--green); }
+.bd-jump svg { flex: 0 0 auto; width: 1.3rem; height: auto; fill: #ffd47e; stroke: #18201d; stroke-width: 2; }
+.bd-group { scroll-margin-top: calc(6.5rem + min(100vw - 2.5rem, var(--max) - 2.5rem) * 0.275); }
+
+/* Claude's own section: gray with a hint of green, unlike the rest of the page. */
+.bd-claude { --soft: #dde4df; --paper: #f2f5f3; --line: #b9c5be; --muted: #4c5852; }
+[data-theme="dark"] .bd-claude { --soft: #333b38; --paper: #262d2a; --line: #4b5a53; --muted: #bcc7c1; }
+
+/* Wide screens: facts and polls take a third, My Take takes two thirds. */
+.bd-row { margin-top: 2.5rem; }
+.bd-row .bd-poll, .bd-stack .bd-chart, .bd-side > :first-child { margin-top: 0; }
+.bd-stack { margin-top: 1.5rem; }
+.bd-row + .bd-split { margin-top: 2.5rem; }
+.bd-facts, .bd-side { min-width: 0; }
+.bd-side { margin-top: 1.5rem; }
+@media (min-width: 960px) {
+  .bd-row, .bd-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0 2rem; align-items: start; }
+  .bd-stack, .bd-side { margin-top: 0; }
+  .bd-cols > h4 { grid-column: 1 / -1; max-width: none; margin-bottom: 1.1rem; }
+  .bd-cols > .bd-src { grid-column: 1 / -1; max-width: none; }
+  .bd-cols > .bd-why { max-width: none; margin-top: 0; }
+  .bd-facts > p:first-child { margin-top: 0; }
+  .bd-cols .bd-steps { grid-template-columns: minmax(0, 1fr); }
+  .bd-cols-poll { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .bd-cols-poll > .bd-side { grid-area: 2 / 2 / span 2; }
+  .bd-cols-poll > .bd-why { grid-area: 3 / 1; margin-top: 1.5rem; }
+  .bd-wide-end { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .bd-tint .bd-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+}
